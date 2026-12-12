@@ -187,21 +187,26 @@ export function useModelLoader() {
     return result.buffer as ArrayBuffer
   }
 
-  // 尝试多组下载地址（每组 = 一套分片），全部失败才报错
-  async function downloadWithFallback(
-    urlSets: string[][],
-    sizeBytes: number,
-    onProgress: (loaded: number, total: number) => void
-  ): Promise<ArrayBuffer> {
-    let lastError: Error | null = null
-    try {
-      return await downloadShards(urlSets, sizeBytes, onProgress)
-    } catch (e: any) {
-      lastError = e
-      console.error('[模型下载] 全部候选地址均失败:', e.message)
+    // 尝试多组下载地址（每组 = 一套分片），全部失败才报错
+    async function downloadWithFallback(
+      urlSets: string[][],
+      sizeBytes: number,
+      onProgress: (loaded: number, total: number) => void
+    ): Promise<ArrayBuffer> {
+      let lastError: Error | null = null
+      // 最多尝试 2 轮：分片级候选回退已覆盖单点故障，
+      // 整体重试兜住代理/网络瞬断导致的多片同时失败
+      for (let round = 0; round < 2; round++) {
+        try {
+          return await downloadShards(urlSets, sizeBytes, onProgress)
+        } catch (e: any) {
+          lastError = e
+          console.error(`[模型下载] 第 ${round + 1} 轮失败:`, e.message)
+        }
+      }
+      console.error('[模型下载] 全部候选地址均失败:', lastError?.message)
+      throw lastError || new Error(t('loader.errAllFailed'))
     }
-    throw lastError || new Error(t('loader.errAllFailed'))
-  }
 
   // 加载并缓存模型
   async function loadModel(modelConfig: ModelConfig): Promise<{ url: string; cacheKey: string } | null> {
@@ -227,6 +232,16 @@ export function useModelLoader() {
       const basePath = modelConfig.modelBaseUrl.replace('https://cdn.jsdelivr.net/', '')
       for (const mirror of jsDelivrMirrors) {
         urlSets.push(modelConfig.modelFiles.map((f) => `${mirror}${basePath}${f}`))
+      }
+    }
+    // unpkg 回退也是 npm CDN：同一包可从 jsDelivr 及其镜像节点获取。
+    // unpkg 偶发 302 重定向链不带 CORS 头导致 fetch 被浏览器拦截，
+    // 追加 jsDelivr 候选组规避（分片级回退自动选择可用节点）
+    if (modelConfig.fallbackBaseUrl.includes('unpkg.com')) {
+      const npmPath = modelConfig.fallbackBaseUrl.replace('https://unpkg.com/', '')
+      const jsDelivrMirrors = ['https://cdn.jsdelivr.net/npm/', 'https://fastly.jsdelivr.net/npm/']
+      for (const mirror of jsDelivrMirrors) {
+        urlSets.push(modelConfig.modelFiles.map((f) => `${mirror}${npmPath}${f}`))
       }
     }
     const cacheKey = `${modelConfig.id}-${modelConfig.modelFiles.join('+')}`
