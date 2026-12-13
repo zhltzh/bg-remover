@@ -58,6 +58,7 @@ const SITES = [
   { id: 'idphoto', href: 'https://idphoto.aixuno.com/', label: '证件照制作' },
   { id: 'restore', href: 'https://restore.aixuno.com/', label: '老照片修复' },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', label: '视频去水印' },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/', label: '效率工具箱' },
 ]
 
 const CURRENT = 'bg'
