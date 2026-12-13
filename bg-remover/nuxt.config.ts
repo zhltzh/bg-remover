@@ -2,7 +2,7 @@
 import { GUIDES, GUIDE_LIST_PATH } from './data/guides'
 
 // 教程详情是动态路由，静态生成时需要显式列出（含语言前缀）
-const NON_DEFAULT_LOCALES = ['en', 'ja', 'ko', 'fr', 'de', 'es', 'ru', 'pt', 'ar']
+const NON_DEFAULT_LOCALES = ['zh', 'ja', 'ko', 'fr', 'de', 'es', 'ru', 'pt', 'ar']
 const guidePaths = [GUIDE_LIST_PATH, ...GUIDES.map((guide) => `${GUIDE_LIST_PATH}/${guide.slug}`)]
 const guidePrerenderRoutes = NON_DEFAULT_LOCALES.flatMap((code) => guidePaths.map((path) => `/${code}${path}`))
 
@@ -47,6 +47,8 @@ export default defineNuxtConfig({
     '/ru/404': { prerender: true },
     '/pt': { prerender: true },
     '/pt/404': { prerender: true },
+    '/zh': { prerender: true },
+    '/zh/404': { prerender: true },
     '/ar': { prerender: true },
     '/ar/404': { prerender: true },
   },
@@ -54,13 +56,13 @@ export default defineNuxtConfig({
   // ===== 国际化（10 语言，阿拉伯语 RTL） =====
   i18n: {
     strategy: 'prefix_except_default',
-    defaultLocale: 'zh',
+    defaultLocale: 'en',
     baseUrl: 'https://bg.aixuno.com',
     detectBrowserLanguage: {
       useCookie: true,
       cookieKey: 'i18n_redirected',
       redirectOn: 'root',
-      fallbackLocale: 'zh',
+      fallbackLocale: 'en',
     },
     locales: [
       { code: 'zh', name: '中文', language: 'zh-CN', file: 'zh.json' },
