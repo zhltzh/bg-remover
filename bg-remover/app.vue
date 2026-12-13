@@ -31,9 +31,9 @@ useHead(() => ({
         sameAs: ['https://github.com/zhltzh/bg-remover'],
         parentOrganization: {
           '@type': 'Organization',
-          '@id': 'https://aixuno.com/#organization',
+          '@id': 'https://md.aixuno.com/#organization',
           name: 'Aixuno',
-          url: 'https://aixuno.com/',
+          url: 'https://md.aixuno.com/',
         },
       }),
     },

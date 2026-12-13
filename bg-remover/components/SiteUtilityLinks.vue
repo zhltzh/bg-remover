@@ -49,13 +49,13 @@ const localePath = useLocalePath();
 
 // 跨站入口：与 SiteNetwork.vue 保持同一份数据
 const SITES = [
-  { id: 'markdown', href: 'https://aixuno.com/', label: 'Markdown 转换' },
+  { id: 'markdown', href: 'https://md.aixuno.com/', label: 'Markdown 转换' },
   { id: 'image', href: 'https://image.aixuno.com/', label: 'Pixkit 图片批量处理' },
   { id: 'compress', href: 'https://compress.aixuno.com/', label: '文件压缩' },
   { id: 'pdf', href: 'https://pdf.aixuno.com/', label: 'PDF 工具' },
   { id: 'bg', href: 'https://bg.aixuno.com/', label: 'AI 抠图' },
   { id: 'scan', href: 'https://scan.aixuno.com/', label: '文档扫描' },
-  { id: 'idphoto', href: 'https://idphoto.aixuno.com/', label: '证件照制作' },
+  { id: 'idphoto', href: 'https://aixuno.com/', label: '证件照制作' },
   { id: 'restore', href: 'https://restore.aixuno.com/', label: '老照片修复' },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', label: '视频去水印' },
   { id: 'devtools', href: 'https://devtools.aixuno.com/', label: '效率工具箱' },
