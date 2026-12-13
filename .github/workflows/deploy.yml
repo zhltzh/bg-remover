@@ -57,3 +57,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  notify-indexnow:
+    name: Notify IndexNow
+    runs-on: ubuntu-latest
+    needs: deploy
+    if: success()
+    steps:
+      - name: Submit URLs to IndexNow
+        run: |
+          sleep 15
+          SHARDS=$(curl -sfL "https://bg.aixuno.com/sitemap_index.xml" | grep -oE '<loc>[^<]+' | sed 's/<loc>//')
+          URLS=$(for s in ${SHARDS}; do curl -sfL "$s" | grep -oE '<loc>[^<]+' | sed 's/<loc>//'; done | sort -u | head -2000)
+          if [ -n "${URLS}" ]; then
+            JSON=$(printf '%s\n' "${URLS}" | jq -R . | jq -sc .)
+            curl -s -X POST "https://api.indexnow.org/IndexNow" -H "Content-Type: application/json; charset=utf-8" -d "{\"host\":\"bg.aixuno.com\",\"key\":\"d46cae43b08bae37858a766e2fb321bf\",\"urlList\":${JSON}}" || true
+          else
+            curl -s "https://api.indexnow.org/indexnow?url=https://bg.aixuno.com/&key=d46cae43b08bae37858a766e2fb321bf" || true
+          fi
