@@ -40,6 +40,7 @@ const SITES = [
   { id: 'idphoto', href: 'https://idphoto.aixuno.com/', mark: 'ID', label: '证件照制作', tone: 'from-pink-500 to-rose-500' },
   { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', label: '老照片修复', tone: 'from-indigo-500 to-indigo-700' },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', label: '视频去水印', tone: 'from-cyan-500 to-blue-600' },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', label: '效率工具箱', tone: 'from-teal-500 to-teal-700' },
 ]
 
 const CURRENT = 'bg'
