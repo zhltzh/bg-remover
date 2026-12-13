@@ -31,9 +31,7 @@ export default defineNuxtConfig({
     '/': { prerender: true },
     '/404': { prerender: true },
     // 各语言版本静态预渲染
-    '/en': { prerender: true },
-    '/en/404': { prerender: true },
-    '/ja': { prerender: true },
+        '/ja': { prerender: true },
     '/ja/404': { prerender: true },
     '/ko': { prerender: true },
     '/ko/404': { prerender: true },
