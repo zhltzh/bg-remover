@@ -1,35 +1,34 @@
-# AI 抠图工具 - 站点概览
-> 免费在线 AI 抠图工具，所有处理在浏览器本地运行。
+# AI BG Remover - Site Overview
+> Free online AI background remover. All processing runs locally in your browser.
 
-> Full text of every page (20 pages): https://bg.aixuno.com/llms-full.txt
+## Brand
+- Name: AI BG Remover
+- Description: Free online AI background remover for batch image processing with high-quality transparent PNG download. Everything runs locally in the browser - images are never uploaded to a server.
+- Language: English (en-US)
 
-## 品牌
-- 名称: AI 抠图
-- 描述: 免费在线 AI 抠图工具，批量去除图片背景，支持高清 PNG 下载。完全在浏览器本地运行，图片不上传服务器，保护隐私。
-- 语言: 中文 (zh-CN)
+## Core Capabilities
+- Automatic image background removal
+- Batch processing of multiple images
+- Supports JPG/PNG/WEBP/AVIF/GIF/SVG
+- Multiple AI models available (BRIA RMBG/MODNet/U²-Net)
+- Runs locally in the browser, no uploads required
 
-## 核心能力
-- 自动去除图片背景
-- 批量处理多张图片
-- 支持 JPG/PNG/WEBP/AVIF/GIF/SVG
-- 多种 AI 模型可选（BRIA RMBG/MODNet/U²-Net）
-- 浏览器本地运行，无需上传
+## Tech Stack
+- AI Engine: ONNX Runtime Web
+- Acceleration: WebGPU, WebAssembly SIMD
+- Models: BRIA RMBG v1.4, MODNet, U²-Net
+- Frontend: Vue 3, Nuxt 3, Tailwind CSS
 
-## 技术栈
-- AI 引擎: ONNX Runtime Web
-- 加速: WebGPU, WebAssembly SIMD
-- 模型: BRIA RMBG v1.4, MODNet, U²-Net
-- 前端: Vue 3, Nuxt 3, Tailwind CSS
+## Pages
+- Home: https://bg.aixuno.com/en
+  - Description: Free online AI background remover - remove image backgrounds instantly
+- 404: https://bg.aixuno.com/en/404
 
-## 页面
-- 首页: https://bg.aixuno.com/
-  - 描述: 在线 AI 抠图工具 - 免费去除图片背景
+## Key Facts
+- All processing runs entirely in the browser; images never leave your device
+- Batch processing supported with no limits on count or size
+- 100% free, no registration or login required
+- First use downloads the AI model (~42MB); subsequent uses are instant thanks to IndexedDB caching
 
-## 关键信息
-- 处理完全在浏览器本地完成，图片不上传任何服务器
-- 支持批量处理，数量和大小无限制
-- 完全免费，无需注册登录
-- 首次需加载 AI 模型（~42MB），之后秒开
-
-## 其他语言
-- English: https://bg.aixuno.com/llms-en.txt
+## Alternate Languages
+- 中文: https://bg.aixuno.com/llms.txt
