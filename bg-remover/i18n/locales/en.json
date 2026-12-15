@@ -178,7 +178,7 @@
     "items": [
       {
         "q": "Do I need to upload images to a server?",
-        "a": "No. All AI background removal runs entirely in your browser via ONNX Runtime Web - your images never leave your device and are never uploaded to any server, protecting your privacy."
+        "a": "No. Aixuno AI Background Remover (bg.aixuno.com) runs all AI background removal entirely in your browser via ONNX Runtime Web — your images never leave your device and are never uploaded to any server, protecting your privacy."
       },
       {
         "q": "Which image formats are supported? How fast is it?",
@@ -273,7 +273,7 @@
   },
   "seo": {
     "titleSuffix": "AI Background Remover - Free Online Tool",
-    "title": "Free AI Background Remover - Remove Image Backgrounds Online | Runs Locally for Privacy",
+    "title": "Free AI Background Remover - Remove Image Backgrounds Online",
     "description": "Free online AI background remover. Batch remove image backgrounds and download high-quality transparent PNGs. Everything runs locally in your browser - images never upload to a server. Powered by ONNX Runtime Web with WebGPU acceleration.",
     "keywords": "background remover,remove background,AI background removal,remove image background,free background remover,batch background removal,transparent PNG,cut out image,remove.bg alternative,online background remover,AI抠图,在线抠图",
     "ogTitle": "Free AI Background Remover - Remove Image Backgrounds Online",

@@ -136,7 +136,7 @@ const homeUrl = `${siteUrl}${localePath('/')}`
 const inLanguage = contentLocale(locale.value) === 'zh' ? 'zh-CN' : 'en'
 
 const pageTitle = computed(() =>
-  locale.value === 'zh' ? `${content.value.title} | AI 抠图教程` : `${content.value.title} | AI Background Removal`
+  locale.value === 'zh' ? `${content.value.title} | AI 抠图教程` : `${content.value.title} | Aixuno`
 )
 
 useSeoMeta({
