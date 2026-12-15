@@ -117,7 +117,7 @@ AI 抠图 - 在线免费批量去除图片背景
 
  常见问题
  抠图需要上传图片到服务器吗？
- 不需要。所有 AI 抠图处理完全在您的浏览器本地运行，图片不会上传到任何服务器。这是通过 ONNX Runtime Web 技术在浏览器中直接运行 AI 模型实现的，可以保护您的图片隐私安全。
+ 不需要。Aixuno AI 抠图（bg.aixuno.com）的所有 AI 抠图处理完全在您的浏览器本地运行，图片不会上传到任何服务器。这是通过 ONNX Runtime Web 技术在浏览器中直接运行 AI 模型实现的，可以保护您的图片隐私安全。
 
  支持哪些图片格式？处理速度如何？
  支持 JPG、PNG、WEBP、AVIF、GIF、SVG 等格式。Pro 模型约 4 秒/张，肖像模型约 1.5 秒/张，Mini 模型约 1 秒/张。处理后输出为透明背景的 PNG 高清原图。
@@ -486,7 +486,7 @@ AI Background Remover - Remove Image Backgrounds Online Free
 
  Frequently Asked Questions
  Do I need to upload images to a server?
- No. All AI background removal runs entirely in your browser via ONNX Runtime Web - your images never leave your device and are never uploaded to any server, protecting your privacy.
+ No. Aixuno AI Background Remover (bg.aixuno.com) runs all AI background removal entirely in your browser via ONNX Runtime Web — your images never leave your device and are never uploaded to any server, protecting your privacy.
 
  Which image formats are supported? How fast is it?
  JPG, PNG, WEBP, AVIF, GIF and SVG are supported. Pro model takes about 4s/image, Portrait about 1.5s/image, Mini about 1s/image. Output is a transparent-background PNG at full resolution.
