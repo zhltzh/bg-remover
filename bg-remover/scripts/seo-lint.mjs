@@ -18,6 +18,7 @@ const checkPage = (file, rel) => {
   pages++
   if (rel.endsWith('404.html') || rel.endsWith('404/index.html') || rel === '404') return
   if (/(^|\/)(200|404|500|offline)\.html$/.test(rel)) return
+  if (rel.startsWith('sitemap.xml/') || rel.includes('/sitemap.xml/')) return
   if (/^og-[^/]*\.html$/.test(rel) || /\/og-[^/]*\.html$/.test(rel)) return
   if (/name="robots"\s+content="[^"]*noindex/.test(html) || html.length < 800) return
 
