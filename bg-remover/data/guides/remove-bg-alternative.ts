@@ -63,7 +63,7 @@ export const removeBgAlternative: Guide = {
     ],
   },
   en: {
-    title: 'remove.bg Alternatives: Free AI Background Removal Without Limits',
+    title: 'remove.bg Alternatives: Free Background Removal, No Limits',
     description:
       'A factual comparison of remove.bg and Aixuno Background Remover (bg.aixuno.com): free credits, upload models, batch capability and privacy — when to choose unlimited local AI cutout.',
     summary: 'How many free credits does remove.bg give? Why can local AI cutout be unlimited? Facts.',
