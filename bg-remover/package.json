@@ -7,7 +7,7 @@
     "prebuild": "node scripts/download-models.mjs",
     "build": "nuxi build",
     "pregenerate": "node scripts/download-models.mjs",
-    "generate": "nuxi generate && node scripts/fix-sitemap.mjs",
+    "generate": "nuxi generate && node scripts/fix-sitemap.mjs && node scripts/seo-lint.mjs .output/public",
     "preview": "nuxi preview",
     "typecheck": "vue-tsc --noEmit"
   },
