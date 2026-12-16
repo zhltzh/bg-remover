@@ -368,5 +368,27 @@
     "saved": "Salvo",
     "prev": "Anterior",
     "next": "Próximo"
+  },
+  "network": {
+    "aria": "Linha de produtos Aixuno",
+    "ecosystem": "Ecossistema de ferramentas Aixuno",
+    "markdown": "Conversor Markdown",
+    "image": "Ferramentas de imagem Pixkit",
+    "compress": "Compressão de arquivos",
+    "pdf": "Ferramentas PDF",
+    "bg": "Removedor de fundo IA",
+    "scan": "Digitalização de documentos",
+    "idphoto": "Foto 3x4",
+    "restore": "Restauração de fotos",
+    "watermark": "Remoção de marca d’água",
+    "devtools": "Ferramentas de produtividade",
+    "feedback": "Feedback por e-mail",
+    "privacy": "Privacidade",
+    "feedbackSubject": "Feedback do removedor de fundo",
+    "compare": {
+      "aria": "Comparação antes/depois",
+      "alt": "Comparação do removedor de fundo IA: à esquerda o retrato original com fundo em degradê, à direita o resultado PNG transparente com as bordas do sujeito totalmente preservadas",
+      "caption": "Esquerda: a foto original. Direita: o resultado — fundo totalmente removido, bordas do sujeito preservadas, pronto para usar como PNG transparente."
+    }
   }
 }

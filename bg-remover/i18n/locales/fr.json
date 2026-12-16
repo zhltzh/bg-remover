@@ -368,5 +368,27 @@
     "saved": "Enregistré",
     "prev": "Précédent",
     "next": "Suivant"
+  },
+  "network": {
+    "aria": "Gamme de produits Aixuno",
+    "ecosystem": "Écosystème d’outils Aixuno",
+    "markdown": "Convertisseur Markdown",
+    "image": "Outils image Pixkit",
+    "compress": "Compression de fichiers",
+    "pdf": "Outils PDF",
+    "bg": "Détourage IA",
+    "scan": "Scan de documents",
+    "idphoto": "Photo d’identité",
+    "restore": "Restauration photo",
+    "watermark": "Suppression de filigrane",
+    "devtools": "Utilitaires dev",
+    "feedback": "Retours par e-mail",
+    "privacy": "Confidentialité",
+    "feedbackSubject": "Retour sur le détourage",
+    "compare": {
+      "aria": "Comparaison avant/après",
+      "alt": "Comparaison du détourage IA : à gauche le portrait original avec fond dégradé, à droite le résultat PNG transparent avec les contours du sujet entièrement préservés",
+      "caption": "À gauche la photo originale, à droite le résultat — fond entièrement supprimé, contours du sujet préservés, utilisable directement en PNG transparent."
+    }
   }
 }

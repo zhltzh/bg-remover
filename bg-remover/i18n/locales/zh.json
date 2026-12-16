@@ -368,5 +368,27 @@
     "saved": "已保存",
     "prev": "上一张",
     "next": "下一张"
+  },
+  "network": {
+    "aria": "Aixuno 产品线",
+    "ecosystem": "Aixuno 工具生态",
+    "markdown": "Markdown 转换",
+    "image": "Pixkit 图片批量处理",
+    "compress": "文件压缩",
+    "pdf": "PDF 工具",
+    "bg": "AI 抠图",
+    "scan": "文档扫描",
+    "idphoto": "证件照制作",
+    "restore": "老照片修复",
+    "watermark": "视频去水印",
+    "devtools": "效率工具箱",
+    "feedback": "邮件反馈",
+    "privacy": "隐私说明",
+    "feedbackSubject": "抠图工具反馈",
+    "compare": {
+      "aria": "抠图效果对比",
+      "alt": "AI 抠图效果对比：左侧为带渐变背景的原始人像照片，右侧为去除背景后的透明 PNG 结果，主体边缘完整保留",
+      "caption": "左侧为原始照片，右侧为抠图结果——背景完全去除，主体边缘保留，可直接使用透明 PNG。"
+    }
   }
 }

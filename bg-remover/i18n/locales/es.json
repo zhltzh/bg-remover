@@ -368,5 +368,27 @@
     "saved": "Guardado",
     "prev": "Anterior",
     "next": "Siguiente"
+  },
+  "network": {
+    "aria": "Línea de productos Aixuno",
+    "ecosystem": "Ecosistema de herramientas Aixuno",
+    "markdown": "Conversor Markdown",
+    "image": "Herramientas de imagen Pixkit",
+    "compress": "Compresión de archivos",
+    "pdf": "Herramientas PDF",
+    "bg": "Eliminador de fondo IA",
+    "scan": "Escáner de documentos",
+    "idphoto": "Foto de carnet",
+    "restore": "Restauración de fotos",
+    "watermark": "Eliminación de marca de agua",
+    "devtools": "Caja de herramientas",
+    "feedback": "Comentarios por correo",
+    "privacy": "Privacidad",
+    "feedbackSubject": "Comentarios del eliminador de fondo",
+    "compare": {
+      "aria": "Comparación antes/después",
+      "alt": "Comparación del eliminador de fondo IA: a la izquierda el retrato original con fondo degradado, a la derecha el resultado PNG transparente con los bordes del sujeto totalmente conservados",
+      "caption": "Izquierda: la foto original. Derecha: el resultado — fondo totalmente eliminado, bordes del sujeto conservados, listo para usar como PNG transparente."
+    }
   }
 }

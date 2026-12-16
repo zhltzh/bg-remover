@@ -368,5 +368,27 @@
     "saved": "保存しました",
     "prev": "前へ",
     "next": "次へ"
+  },
+  "network": {
+    "aria": "Aixuno 製品ライン",
+    "ecosystem": "Aixuno ツールエコシステム",
+    "markdown": "Markdown 変換",
+    "image": "Pixkit 画像ツール",
+    "compress": "ファイル圧縮",
+    "pdf": "PDF ツール",
+    "bg": "AI 切り抜き",
+    "scan": "ドキュメントスキャン",
+    "idphoto": "証明写真",
+    "restore": "写真復元",
+    "watermark": "ウォーターマーク削除",
+    "devtools": "効率ツールボックス",
+    "feedback": "メールフィードバック",
+    "privacy": "プライバシー",
+    "feedbackSubject": "切り抜きツールへのフィードバック",
+    "compare": {
+      "aria": "切り抜き効果比較",
+      "alt": "AI 切り抜き効果比較：左がグラデーション背景付きの元のポートレート、右が背景を除去した透過 PNG の結果で、被写体の輪郭が完全に保たれています",
+      "caption": "左が元の写真、右が切り抜き結果——背景は完全に除去され、被写体の輪郭が保たれた透過 PNG としてそのまま使えます。"
+    }
   }
 }

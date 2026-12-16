@@ -320,11 +320,11 @@
 
       <!-- ===== 模型对比（H2） ===== -->
       <!-- 抠图效果对比 -->
-      <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-4" aria-label="抠图效果对比">
+      <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-4" :aria-label="$t('network.compare.aria')">
         <figure class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
           <img
             src="/bg-cutout.webp"
-            alt="AI 抠图效果对比：左侧为带渐变背景的原始人像照片，右侧为去除背景后的透明 PNG 结果，主体边缘完整保留"
+            :alt="$t('network.compare.alt')"
             width="2400"
             height="1280"
             loading="lazy"
@@ -333,7 +333,7 @@
           />
         </figure>
         <p class="mt-4 text-center text-sm text-gray-500">
-          左侧为原始照片，右侧为抠图结果——背景完全去除，主体边缘保留，可直接使用透明 PNG。
+          {{ $t('network.compare.caption') }}
         </p>
       </section>
 

@@ -1,8 +1,10 @@
 <template>
   <!-- 页脚：站群、分享、反馈与隐私入口 -->
   <div class="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
-    <nav aria-label="Aixuno 产品线" class="mt-8 border-t border-gray-200 pt-5">
-      <div class="text-[11px] font-bold uppercase tracking-widest text-gray-400">Aixuno 工具生态</div>
+    <nav :aria-label="$t('network.aria')" class="mt-8 border-t border-gray-200 pt-5">
+      <div class="text-[11px] font-bold uppercase tracking-widest text-gray-400">
+        {{ $t('network.ecosystem') }}
+      </div>
       <div class="mt-2.5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         <a
           v-for="site in SITES"
@@ -10,7 +12,7 @@
           :href="site.id === CURRENT ? undefined : site.href"
           :aria-current="site.id === CURRENT ? 'page' : undefined"
           :class="site.id === CURRENT ? 'font-semibold text-gray-900' : 'text-gray-600 transition-colors hover:text-gray-900'"
-          >{{ site.label }}</a
+          >{{ $t(`network.${site.id}`) }}</a
         >
       </div>
     </nav>
@@ -20,7 +22,7 @@
         :href="mailHref"
         rel="nofollow"
         class="underline-offset-2 hover:text-gray-700 hover:underline"
-        >邮件反馈</a
+        >{{ $t('network.feedback') }}</a
       >
       <span class="mx-1.5">·</span>
       <a
@@ -36,7 +38,7 @@
       >
       <span class="mx-1.5">·</span>
       <NuxtLink to="/privacy" class="underline-offset-2 hover:text-gray-700 hover:underline"
-        >隐私说明</NuxtLink
+        >{{ $t('network.privacy') }}</NuxtLink
       >
     </p>
   </div>
@@ -45,20 +47,21 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
 
+const { t } = useI18n();
 const localePath = useLocalePath();
 
-// 跨站入口：与 SiteNetwork.vue 保持同一份数据
+// 跨站入口：与 SiteNetwork.vue 保持同一份数据（文案走 i18n network.*）
 const SITES = [
-  { id: 'markdown', href: 'https://md.aixuno.com/', label: 'Markdown 转换' },
-  { id: 'image', href: 'https://image.aixuno.com/', label: 'Pixkit 图片批量处理' },
-  { id: 'compress', href: 'https://compress.aixuno.com/', label: '文件压缩' },
-  { id: 'pdf', href: 'https://pdf.aixuno.com/', label: 'PDF 工具' },
-  { id: 'bg', href: 'https://bg.aixuno.com/', label: 'AI 抠图' },
-  { id: 'scan', href: 'https://scan.aixuno.com/', label: '文档扫描' },
-  { id: 'idphoto', href: 'https://aixuno.com/', label: '证件照制作' },
-  { id: 'restore', href: 'https://restore.aixuno.com/', label: '老照片修复' },
-  { id: 'watermark', href: 'https://watermark.aixuno.com/', label: '视频去水印' },
-  { id: 'devtools', href: 'https://devtools.aixuno.com/', label: '效率工具箱' },
+  { id: 'markdown', href: 'https://md.aixuno.com/' },
+  { id: 'image', href: 'https://image.aixuno.com/' },
+  { id: 'compress', href: 'https://compress.aixuno.com/' },
+  { id: 'pdf', href: 'https://pdf.aixuno.com/' },
+  { id: 'bg', href: 'https://bg.aixuno.com/' },
+  { id: 'scan', href: 'https://scan.aixuno.com/' },
+  { id: 'idphoto', href: 'https://aixuno.com/' },
+  { id: 'restore', href: 'https://restore.aixuno.com/' },
+  { id: 'watermark', href: 'https://watermark.aixuno.com/' },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/' },
 ]
 
 const CURRENT = 'bg'
@@ -69,6 +72,6 @@ const mailHref = ref("#");
 
 onMounted(() => {
   const address = ["bushiyayaya", "qq.com"].join("@");
-  mailHref.value = `mailto:${address}?subject=${encodeURIComponent("抠图工具反馈")}`;
+  mailHref.value = `mailto:${address}?subject=${encodeURIComponent(t('network.feedbackSubject'))}`;
 });
 </script>

@@ -368,5 +368,27 @@
     "saved": "Saved",
     "prev": "Previous",
     "next": "Next"
+  },
+  "network": {
+    "aria": "Aixuno product line",
+    "ecosystem": "Aixuno tool ecosystem",
+    "markdown": "Markdown Converter",
+    "image": "Pixkit Image Tools",
+    "compress": "File Compression",
+    "pdf": "PDF Tools",
+    "bg": "AI Background Remover",
+    "scan": "Document Scan",
+    "idphoto": "ID Photo",
+    "restore": "Photo Restore",
+    "watermark": "Watermark Remover",
+    "devtools": "Dev Tools",
+    "feedback": "Email feedback",
+    "privacy": "Privacy",
+    "feedbackSubject": "Background remover feedback",
+    "compare": {
+      "aria": "Before/after comparison",
+      "alt": "AI background removal comparison: left is the original portrait photo with a gradient background, right is the transparent PNG result with the subject edges fully preserved",
+      "caption": "Left: the original photo. Right: the cutout — background fully removed, subject edges preserved, ready to use as a transparent PNG."
+    }
   }
 }

@@ -368,5 +368,27 @@
     "saved": "저장됨",
     "prev": "이전",
     "next": "다음"
+  },
+  "network": {
+    "aria": "Aixuno 제품군",
+    "ecosystem": "Aixuno 도구 생태계",
+    "markdown": "Markdown 변환",
+    "image": "Pixkit 이미지 도구",
+    "compress": "파일 압축",
+    "pdf": "PDF 도구",
+    "bg": "AI 배경 제거",
+    "scan": "문서 스캔",
+    "idphoto": "증명사진",
+    "restore": "옛날사진 복원",
+    "watermark": "워터마크 제거",
+    "devtools": "효율 도구상자",
+    "feedback": "이메일 피드백",
+    "privacy": "개인정보",
+    "feedbackSubject": "배경 제거 도구 피드백",
+    "compare": {
+      "aria": "배경 제거 결과 비교",
+      "alt": "AI 배경 제거 결과 비교: 왼쪽은 그라데이션 배경의 원본 인물 사진, 오른쪽은 배경이 제거된 투명 PNG 결과이며 피사체 가장자리가 온전히 유지됩니다",
+      "caption": "왼쪽은 원본 사진, 오른쪽은 배경 제거 결과——배경이 완전히 지워지고 피사체 가장자리가 유지된 투명 PNG로 바로 사용할 수 있습니다."
+    }
   }
 }

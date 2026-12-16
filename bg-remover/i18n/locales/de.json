@@ -368,5 +368,27 @@
     "saved": "Gespeichert",
     "prev": "Zurück",
     "next": "Weiter"
+  },
+  "network": {
+    "aria": "Aixuno-Produktfamilie",
+    "ecosystem": "Aixuno-Ökosystem",
+    "markdown": "Markdown-Konverter",
+    "image": "Pixkit Bild-Tools",
+    "compress": "Dateikomprimierung",
+    "pdf": "PDF-Tools",
+    "bg": "KI-Freisteller",
+    "scan": "Dokument-Scan",
+    "idphoto": "ID-Foto",
+    "restore": "Fotorestaurierung",
+    "watermark": "Wasserzeichen-Entfernung",
+    "devtools": "Dev-Werkzeuge",
+    "feedback": "E-Mail-Feedback",
+    "privacy": "Datenschutz",
+    "feedbackSubject": "Feedback zum Freisteller",
+    "compare": {
+      "aria": "Vorher/Nachher-Vergleich",
+      "alt": "KI-Freisteller-Vergleich: links das Originalporträt mit Farbverlaufshintergrund, rechts das transparente PNG-Ergebnis mit vollständig erhaltenen Motivkanten",
+      "caption": "Links das Originalfoto, rechts das Ergebnis — Hintergrund vollständig entfernt, Motivkanten erhalten, direkt als transparentes PNG nutzbar."
+    }
   }
 }
