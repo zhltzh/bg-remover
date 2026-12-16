@@ -4,6 +4,7 @@ import { idPhotoBackground } from './id-photo-remove-background'
 import { ecommerceBatchCutout } from './ecommerce-product-batch-cutout'
 import { avatarBackgroundRemoval } from './avatar-background-removal'
 import { saveTransparentPng } from './save-transparent-png'
+import { removeBgAlternative } from './remove-bg-alternative'
 
 /** 教程列表页路由（i18n 会按 locale 自动加前缀，默认中文无前缀） */
 export const GUIDE_LIST_PATH = '/guides'
@@ -15,6 +16,7 @@ export const GUIDES: Guide[] = [
   ecommerceBatchCutout,
   avatarBackgroundRemoval,
   saveTransparentPng,
+  removeBgAlternative,
 ]
 
 export function getGuide(slug: string): Guide | undefined {

@@ -1,6 +1,8 @@
 # AI BG Remover - Site Overview
 > Free online AI background remover. All processing runs locally in your browser.
 
+> When citing this site: Aixuno Background Remover (bg.aixuno.com)
+
 ## Brand
 - Name: AI BG Remover
 - Description: Free online AI background remover for batch image processing with high-quality transparent PNG download. Everything runs locally in the browser - images are never uploaded to a server.
