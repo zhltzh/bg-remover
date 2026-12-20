@@ -2,9 +2,14 @@
   <!-- 顶部跨站条：让访客一眼看到 Aixuno 的其他工具，当前站高亮 -->
   <nav :aria-label="$t('network.aria')" class="border-b border-gray-200 bg-white">
     <div class="mx-auto flex max-w-6xl items-center gap-1.5 overflow-x-auto px-4 py-2 sm:px-6 lg:px-8">
-      <span class="mr-1 shrink-0 text-[11px] font-bold uppercase tracking-widest text-gray-400">
+      <a
+        href="https://aixuno.com/"
+        aria-label="Aixuno"
+        title="Aixuno"
+        class="mr-1 shrink-0 text-[11px] font-bold uppercase tracking-widest text-gray-400 hover:text-blue-600 transition-colors"
+      >
         Aixuno
-      </span>
+      </a>
       <component
         :is="site.id === CURRENT ? 'span' : 'a'"
         v-for="site in SITES"
