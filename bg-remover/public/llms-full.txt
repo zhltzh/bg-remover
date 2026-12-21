@@ -10,7 +10,7 @@
 - [AI抠图 - 在线免费批量抠图工具](https://bg.aixuno.com)
 - [إزالة خلفية الصورة بالذكاء الاصطناعي مجانًا - احذف خلفيات الصور عبر الإنترنت](https://bg.aixuno.com/ar)
 - [Kostenloser KI-Hintergrundentferner – Bildhintergründe online entfernen](https://bg.aixuno.com/de)
-- [Free AI Background Remover - Remove Image Backgrounds Online](https://bg.aixuno.com/en)
+- [Free AI Background Remover - Remove Image Backgrounds Online](https://bg.aixuno.com/)
 - [Quitar Fondo de Imagen Gratis - Elimina Fondos de Fotos en Línea](https://bg.aixuno.com/es)
 - [Suppresseur d&#x27;arrière-plan IA gratuit - Supprimer le fond d&#x27;une image en ligne](https://bg.aixuno.com/fr)
 - [無料AI背景除去 - 画像の背景をオンラインで削除](https://bg.aixuno.com/ja)
@@ -392,7 +392,8 @@ KI-Hintergrundentferner - Bildhintergründe online kostenlos entfernen
 
 ## Free AI Background Remover - Remove Image Backgrounds Online
 
-URL: https://bg.aixuno.com/en
+URL: https://bg.aixuno.com/
+
 Summary: Free online AI background remover. Batch remove image backgrounds and download high-quality transparent PNGs. Everything runs locally in your browser - images never upload to a server. Powered by ONNX Runtime Web with WebGPU acceleration.
 
 AI Background Remover - Remove Image Backgrounds Online Free
